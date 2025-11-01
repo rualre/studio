@@ -1,3 +1,124 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-students",
+      "description": "Happy students and teachers in a classroom setting",
+      "imageUrl": "https://images.unsplash.com/photo-1758270704524-596810e891b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdHVkZW50cyUyMGNsYXNzcm9vbXxlbnwwfHx8fDE3NjE5NDY1NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students classroom"
+    },
+    {
+      "id": "team-director",
+      "description": "Portrait of the school director",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTkwOTQyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "team-teacher-1",
+      "description": "Portrait of a teacher",
+      "imageUrl": "https://images.unsplash.com/photo-1643773664163-1b7c307ae888?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVhY2hlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTk3MDg4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teacher portrait"
+    },
+    {
+      "id": "team-teacher-2",
+      "description": "Portrait of another teacher",
+      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE4ODE5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "team-teacher-3",
+      "description": "Portrait of a third teacher",
+      "imageUrl": "https://images.unsplash.com/photo-1739258845014-30fb89b98a46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMHRlYWNoZXJ8ZW58MHx8fHwxNzYxODY3MTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman teacher"
+    },
+    {
+      "id": "preschool-kids",
+      "description": "Preschool children playing and learning",
+      "imageUrl": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGlsZHJlbiUyMHBsYXlpbmd8ZW58MHx8fHwxNzYxODk2NTQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children playing"
+    },
+    {
+      "id": "elementary-kids",
+      "description": "Elementary school students in a library",
+      "imageUrl": "https://images.unsplash.com/photo-1637068302763-a8284115e920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdHVkZW50cyUyMGxpYnJhcnl8ZW58MHx8fHwxNzYxOTA2Njc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students library"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Students in a science fair",
+      "imageUrl": "https://images.unsplash.com/photo-1582513166998-56ed1ea02d13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2llbmNlJTIwZmFpcnxlbnwwfHx8fDE3NjE5NDc2NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science fair"
+    },
+    {
+      "id": "gallery-2",
+      "description": "School sports day event",
+      "imageUrl": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzY2hvb2wlMjBzcG9ydHN8ZW58MHx8fHwxNzYxODc1NTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school sports"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Students participating in a religious ceremony",
+      "imageUrl": "https://images.unsplash.com/photo-1760295336583-41ac07e408a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWxpZ2lvdXMlMjBjZXJlbW9ueXxlbnwwfHx8fDE3NjE4ODMyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "religious ceremony"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Art class with students painting",
+      "imageUrl": "https://images.unsplash.com/photo-1535673774336-ef95d2851cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnQlMjBjbGFzc3xlbnwwfHx8fDE3NjE5NzA4ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art class"
+    },
+    {
+      "id": "gallery-5",
+      "description": "School band performing",
+      "imageUrl": "https://images.unsplash.com/photo-1680920727057-1e4028c666ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2hvb2wlMjBiYW5kfGVufDB8fHx8MTc2MTkxMDYwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school band"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Students on a field trip",
+      "imageUrl": "https://images.unsplash.com/photo-1630830607408-261889eb4968?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmaWVsZCUyMHRyaXB8ZW58MHx8fHwxNzYxOTcwODgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "field trip"
+    },
+    {
+      "id": "gallery-7",
+      "description": "Environmental education project",
+      "imageUrl": "https://images.unsplash.com/photo-1590682680695-43b964a3ae17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGFudGluZyUyMHRyZWVzfGVufDB8fHx8MTc2MTkxOTQ2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "planting trees"
+    },
+    {
+      "id": "gallery-8",
+      "description": "Christmas celebration at school",
+      "imageUrl": "https://images.unsplash.com/photo-1730482924249-0ce44960fff1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaHJpc3RtYXMlMjBjZWxlYnJhdGlvbnxlbnwwfHx8fDE3NjE5NzA4ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "christmas celebration"
+    },
+    {
+      "id": "news-1",
+      "description": "Announcement of the new school year",
+      "imageUrl": "https://images.unsplash.com/photo-1591123120675-6f7f1aae0e5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzY2hvb2wlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjE4NTk1OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school building"
+    },
+    {
+      "id": "news-2",
+      "description": "Recap of the annual cultural festival",
+      "imageUrl": "https://images.unsplash.com/photo-1603795852953-7e83fcde81a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjdWx0dXJhbCUyMGZlc3RpdmFsfGVufDB8fHx8MTc2MTkwMTg1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cultural festival"
+    },
+    {
+      "id": "news-3",
+      "description": "Information about upcoming parent-teacher meetings",
+      "imageUrl": "https://images.unsplash.com/photo-1503423571797-2d2bb372094a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZWV0aW5nJTIwcm9vbXxlbnwwfHx8fDE3NjE4ODE0MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meeting room"
+    },
+    {
+      "id": "map-location",
+      "description": "Map showing the location of Centro Educativo Carrusel",
+      "imageUrl": "https://images.unsplash.com/photo-1552853160-8ec65527b252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXAlMjBsb2NhdGlvbnxlbnwwfHx8fDE3NjE5NjQ5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "map location"
+    },
+    {
+      "id": "about-us-history",
+      "description": "An old photo of the school building or first students",
+      "imageUrl": "https://images.unsplash.com/photo-1680634658361-1e3a483d2138?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwc2Nob29sfGVufDB8fHx8MTc2MTk3MDg4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage school"
+    }
+  ]
 }
